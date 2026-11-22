@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Привет! Я вайб-кодер 👋</h1>
 
-<!--
-**vchirkova8-lab/vchirkova8-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Vibe Coder | Freelancer — собираю работающие продукты за дни, а не недели</h3>
 
-Here are some ideas to get you started:
+- 🚀 Делаю проекты на вайб-кодинге: от сайтов и лендингов до трекеров и CRM-систем
+- 🤖 Я — архитектор: формулирую задачу, продумываю сценарии и бизнес-логику, нейросеть пишет код
+- 📦 Собираю MVP, чат-боты, сайты и внутренние инструменты для малого бизнеса и небольших команд
+- 🧰 Стек: HTML/CSS/JS, localStorage, Docker; в каждом проекте — адаптив, инструкция по запуску и README со скриншотами
+- 📫 Связь: Vchirkova8@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Проекты
+
+| Проект | Что делает |
+|---|---|
+| [**NordFlow Tasks**](https://github.com/vchirkova8-lab/nordflow-tasks) | Внутренний трекер проектов и задач: канбан-доска с drag-n-drop, роли (админ, руководитель, сотрудник), комментарии, уведомления, поиск, тёмная тема |
+| [**Balance Studio**](https://github.com/vchirkova8-lab/balance-tracker) | Трекер привычек для студии йоги и фитнеса: серии и напоминания, календарь, запись на занятия, роли ученик/тренер |
+| [**GoalPath**](https://github.com/vchirkova8-lab/goalpath-tracker) | Трекер целей: большие цели из маленьких шагов, прогресс-бары, дневник, экспорт |
+
+## 🎯 Как я работаю
+
+Бриф → ТЗ → расчёт цены (часы × ставка + риски) → сборка спринтами с демо → правки → сдача и поддержка.
+Два пакета: **«База»** (создаю и передаю) и **«База+»** (+ ежемесячная поддержка).
+
+---
+
+🌐 Сайт-портфолио: [vibe-portfolio-g5qf.zai-ai.site](https://vibe-portfolio-g5qf.zai-ai.site)
