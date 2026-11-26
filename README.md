@@ -15,6 +15,8 @@
 | [**NordFlow Tasks**](https://github.com/vchirkova8-lab/nordflow-tasks) | Внутренний трекер проектов и задач: канбан-доска с drag-n-drop, роли (админ, руководитель, сотрудник), комментарии, уведомления, поиск, тёмная тема |
 | [**Balance Studio**](https://github.com/vchirkova8-lab/balance-tracker) | Трекер привычек для студии йоги и фитнеса: серии и напоминания, календарь, запись на занятия, роли ученик/тренер |
 | [**GoalPath**](https://github.com/vchirkova8-lab/goalpath-tracker) | Трекер целей: большие цели из маленьких шагов, прогресс-бары, дневник, экспорт |
+| [**Calculator**](https://github.com/vchirkova8-lab/Calculator) | Онлайн-калькулятор стоимости услуг: параметры, доп. услуги и мгновенный расчёт итога |
+| [**ChatBotsSalonKrasoti**](https://github.com/vchirkova8-lab/ChatBotsSalonKrasoti) | Чат-боты для салона красоты: запись клиентов, ответы на частые вопросы, напоминания о визите |
 
 ## 🎯 Как я работаю
 
@@ -27,5 +29,5 @@
 
 ## 💼 Заказать
 
-- **Kwork:** [kwork.ru/user/shinkog](https://kwork.ru/user/shinkog) — чат-боты для ВКонтакте от 500 ₽, онлайн-калькуляторы для сайта от 1 000 ₽
+- **Kwork:** [kwork.ru/user/shinkog](https://kwork.ru/user/shinkog) — чат-боты для ВКонтакте от 3 000 ₽, онлайн-калькуляторы для сайта от 5 000 ₽
 - **Сайт-портфолио:** [vibe-portfolio-g5qf.zai-ai.site](https://vibe-portfolio-g5qf.zai-ai.site/)
