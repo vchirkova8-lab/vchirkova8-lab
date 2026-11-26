@@ -24,3 +24,8 @@
 ---
 
 🌐 Сайт-портфолио: [vibe-portfolio-g5qf.zai-ai.site](https://vibe-portfolio-g5qf.zai-ai.site)
+
+## 💼 Заказать
+
+- **Kwork:** [kwork.ru/user/shinkog](https://kwork.ru/user/shinkog) — чат-боты для ВКонтакте от 500 ₽, онлайн-калькуляторы для сайта от 1 000 ₽
+- **Сайт-портфолио:** [vibe-portfolio-g5qf.zai-ai.site](https://vibe-portfolio-g5qf.zai-ai.site/)
